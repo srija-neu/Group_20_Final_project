@@ -41,10 +41,10 @@ Each network may contain multiple enterprises such as:
 3. Enterprise (Organization Group Layer)
 
 Each enterprise has:
-	•	Its own Admin
-	•	Organization directory
-	•	User accounts
-	•	Role-based work areas
+• Its own Admin
+• Organization directory
+• User accounts
+• Role-based work areas
 
 4. Organization (Functional Layer)
 
